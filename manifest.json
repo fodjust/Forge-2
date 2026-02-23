@@ -1,0 +1,10 @@
+{
+  "name": "FORGE — 90-Day Program",
+  "short_name": "FORGE",
+  "description": "Personal 90-day workout tracker. Push, Pull, Cardio, Legs, Core.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait"
+}
